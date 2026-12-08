@@ -94,46 +94,6 @@ The person behind the code &nbsp;·&nbsp; The work beyond the code.
 
 
 
-<div align="center">
-  
-  ## 🏆 Iran's GitHub Rising Star
-  <blockquote>
-    <b>HamiParsa</b> — One of the most active developers in Iran's GitHub community
-  </blockquote>
-  <br/>
-
-  <div align="center">
-    <img src="/fullsize.gif" width="20px"/>
-    🌟 National Ranking
-    <img src="/fullsize.gif" width="20px"/>
-  </div>
-  <br/>
-
-  <a href="https://user-badge.committers.top/iran/HamiParsa">
-    <img src="https://user-badge.committers.top/iran/HamiParsa.svg" />
-  </a>
-  <br/><br/>
-  
-  ### 💎 Why Support HamiParsa?
-  <table>
-    <tr>
-      <td>📈</td>
-      <td><b>Consistent Activity</b><br/>Ranking among Iran's top developers</td>
-    </tr>
-    <tr>
-      <td>🌍</td>
-      <td><b>Open Source Contributor</b><br/>Strengthening the open-source ecosystem</td>
-    </tr>
-    <tr>
-      <td>🚀</td>
-      <td><b>Inspiration to Others</b><br/>Inspiring the next generation of coders</td>
-    </tr>
-  </table>
-  <br/>
-  ✨ **Show your support with a ⭐ star or a 👥 follow!** ✨
-  <img src="/poster-hami.png" />
-</div>
-
 <!-- SECTION: BADASS INTRO -->
 
 
